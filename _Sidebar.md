@@ -1,5 +1,6 @@
 * Personalización
   * [[Cambiar fondo de pantalla]]
+  * [[Configurar los efectos avanzados del entorno MATE]]
   * [[Personalizar el entorno MATE]]
 
 * Oficina
